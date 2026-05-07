@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Semangat Belajar!</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg, #ffb6f9, #9fd3ff);
+      overflow:hidden;
+    }
+
+    .container{
+      width:90%;
+      max-width:500px;
+      background:white;
+      padding:30px;
+      border-radius:25px;
+      text-align:center;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      position:relative;
+    }
+
+    h1{
+      color:#ff4fa3;
+      margin-bottom:15px;
+      font-size:2rem;
+    }
+
+    p{
+      color:#555;
+      font-size:1.1rem;
+      margin-bottom:20px;
+    }
+
+    .stickers{
+      font-size:50px;
+      margin-bottom:15px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce{
+      0%,100%{
+        transform: translateY(0);
+      }
+      50%{
+        transform: translateY(-10px);
+      }
+    }
+
+    .buttons{
+      position:relative;
+      height:120px;
+    }
+
+    button{
+      padding:12px 25px;
+      border:none;
+      border-radius:15px;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+      position:absolute;
+    }
+
+    #yesBtn{
+      background:#ff69b4;
+      color:white;
+      left:30%;
+      top:40px;
+    }
+
+    #yesBtn:hover{
+      background:#ff3c9e;
+      transform:scale(1.1);
+    }
+
+    #noBtn{
+      background:#6bb8ff;
+      color:white;
+      left:55%;
+      top:40px;
+    }
+
+    #message{
+      margin-top:20px;
+      font-size:1.2rem;
+      color:#ff4fa3;
+      font-weight:bold;
+      min-height:50px;
+    }
+
+    .floating{
+      position:absolute;
+      font-size:30px;
+      animation: float 6s linear infinite;
+      opacity:0.7;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(100vh);
+      }
+      100%{
+        transform:translateY(-120vh);
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Stiker Mengambang -->
+  <div class="floating" style="left:10%;">📚</div>
+  <div class="floating" style="left:30%; animation-duration:7s;">🌸</div>
+  <div class="floating" style="left:50%; animation-duration:5s;">✨</div>
+  <div class="floating" style="left:70%; animation-duration:8s;">💖</div>
+  <div class="floating" style="left:90%; animation-duration:6s;">🎀</div>
+
+  <
